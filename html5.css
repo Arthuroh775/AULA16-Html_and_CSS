@@ -1,0 +1,40 @@
+div{
+    background-color: rgb(140, 224, 196);
+    h1{
+        text-align: center;
+        font-size: 2rem;
+        color: #ECECF1;
+        background-image: url(https://i.pinimg.com/1200x/10/74/92/107492469fdd86fc04c8c1302a032fe6.jpg);
+    }
+    
+}
+.header1{
+     display: flex;
+        justify-content: center;
+        background-color: #202123;
+       
+}
+header{
+    background-color: #202123;
+    color: #ECECF1;
+}
+body{
+    background-color: #34383f;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ECECF1;
+}
+footer{
+     background-color: #202123;
+}
+.header img {
+  width: 280px;
+  border-radius: 16px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+button{
+    background-color: #10A37F;
+    border-radius: 30px;
+}
+#sobre{
+    font-size: 1rem;
+}
